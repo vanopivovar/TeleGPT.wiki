@@ -2,11 +2,11 @@ Welcome to the TeleGPT wiki!
 
 This is a telegram bot interacting with chatGPT.
 
-Project can be easily deployed on Heroku.
+The project can be easily deployed on Heroku.
 
 Don't forget to add an environment to Heroku:
 APP_LINK - application link
 BOT_TOKEN - Telegram bot token
-OPENAI_TOKEN = OpenAI token
+OPENAI_TOKEN - OpenAI token
 
 Enjoy =)
