@@ -7,7 +7,5 @@ You need to add an environment to Heroku:
 APP_LINK - application link
 BOT_TOKEN - Telegram bot token
 OPENAI_TOKEN = OpenAI token
-!https://ibb.co/WfPtnsx!
-
 
 Enjoy =)
