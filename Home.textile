@@ -3,7 +3,12 @@ Welcome to the TeleGPT wiki!
 This is a telegram bot interacting with chatGPT.
 
 This project can be easily deployed on Heroku.
-# Add the telegram tokens of the bot and the openAI API to the environment variables in the Heroku settings.
-# Don't forget to replace the application link in the code (https://pivovar-gpt-bot.herokuapp.com /), on the link to your application.
+You need to add an environment to Heroku:
+APP_LINK - application link
+BOT_TOKEN - Telegram bot token
+OPENAI_TOKEN = OpenAI token
+
+!https://ibb.co/WfPtnsx!
+
 
 Enjoy =)
